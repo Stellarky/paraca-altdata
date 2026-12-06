@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-06",
+ "generated_utc": "2026-12-05T15:19:52+00:00",
+ "observation": {
+  "date": "2026-12-06",
+  "price": 1854.0,
+  "price_date": "2026-12-04",
+  "price_source": "daily close (Yahoo Finance 4809.T, Stooq fallback)",
+  "waitlist_now_pct": 64.11,
+  "waitlist_change_14d_pp": -0.66,
+  "waitlist_daily_sd_pp": 0.312,
+  "waitlist_z": -0.57,
+  "days_of_history": 48,
+  "listings": 466,
+  "rent_changes": 0,
+  "runs_ok": 3400,
+  "runs_total": 3400,
+  "portal_lots": 381,
+  "official_lots": 2701.0,
+  "owned_spaces_q3": 5912.0,
+  "owned_spaces_now": 5976,
+  "owned_lots_now": 354,
+  "owned_asof": "2026-12-03",
+  "revenue_owned_share": 0.16645244215938304,
+  "q4_model": 4824,
+  "q4_lo": 4699,
+  "q4_hi": 4949,
+  "q4_guidance_implied": 4890,
+  "fy_model": 18634,
+  "fy_guidance": 18700.0,
+  "latest_release": "2026-08-06",
+  "paraca_vs_park24_1m": -0.071,
+  "north_snow_qtd_cm": 84.3,
+  "north_snow_ly_cm": 65.5,
+  "night_light_change_pct": 0.2
+ },
+ "debate": {
+  "round1": [
+   {
+    "agent": "demand",
+    "title": "Demand analyst (alt data)",
+    "target": 1984,
+    "confidence": 0.45,
+    "argument": "Waitlisted share is 64.11% (-0.66 pp over 14 days, z = -0.57). Owned spaces are 5,976 vs 5,912 at Q3 (+1.1%). That implies leased revenue per space -0.33% and EPS -0.38%. Satellite night lights over the panel markets are +0.2% (7-day vs 30-day median). Snow in the northern strongholds is 84.3 cm quarter to date vs 65.5 cm a year ago."
+   },
+   {
+    "agent": "valuation",
+    "title": "Valuation analyst (official data)",
+    "target": 1959,
+    "confidence": 0.6,
+    "argument": "The run-rate model puts FY2026 revenue at ¥18,634 mn against guidance of ¥18,700 mn (-0.35%). At 4.5x operating leverage that is EPS -1.59%. Q4 model ¥4,824 mn, band ¥4,699–4,949 mn. Over the past month Paraca has moved -7.1% relative to Park24."
+   },
+   {
+    "agent": "skeptic",
+    "title": "Skeptic (measurement and risk)",
+    "target": 1991,
+    "confidence": 0.55,
+    "argument": "The portal covers 14% of Paraca's 2,701 lots and has only 48 days of history, so its reliability weight is 0.251. 0 rent changes have been seen. Collection is healthy (3400/3400 runs ok). Nothing yet justifies moving from ¥1,991. Weather, satellite and attention signals are context only: none has been calibrated against revenue."
+   }
+  ],
+  "round2": [
+   {
+    "agent": "demand",
+    "title": "Demand analyst (alt data)",
+    "target": 1995,
+    "confidence": 0.45,
+    "argument": "Waitlisted share is 64.11% (-0.66 pp over 14 days, z = -0.57). Owned spaces are 5,976 vs 5,912 at Q3 (+1.1%). That implies leased revenue per space -0.33% and EPS -0.38%. Satellite night lights over the panel markets are +0.2% (7-day vs 30-day median). Snow in the northern strongholds is 84.3 cm quarter to date vs 65.5 cm a year ago.",
+    "rebuttal": "To the skeptic: fair, the 14-day move is only -0.57 SD of daily noise. I halve my adjustment, but the owned-lot additions are official and stay in.",
+    "moved": 11
+   },
+   {
+    "agent": "valuation",
+    "title": "Valuation analyst (official data)",
+    "target": 1975,
+    "confidence": 0.6,
+    "argument": "The run-rate model puts FY2026 revenue at ¥18,634 mn against guidance of ¥18,700 mn (-0.35%). At 4.5x operating leverage that is EPS -1.59%. Q4 model ¥4,824 mn, band ¥4,699–4,949 mn. Over the past month Paraca has moved -7.1% relative to Park24.",
+    "rebuttal": "To the demand analyst: guidance-implied Q4 (¥4,890 mn) sits inside my model's own error band, so the shortfall is not significant. I halve it.",
+    "moved": 16
+   },
+   {
+    "agent": "skeptic",
+    "title": "Skeptic (measurement and risk)",
+    "target": 1989,
+    "confidence": 0.55,
+    "argument": "The portal covers 14% of Paraca's 2,701 lots and has only 48 days of history, so its reliability weight is 0.251. 0 rent changes have been seen. Collection is healthy (3400/3400 runs ok). Nothing yet justifies moving from ¥1,991. Weather, satellite and attention signals are context only: none has been calibrated against revenue.",
+    "rebuttal": "To the valuation analyst: I accept official data over portal data. I let the demand case in at my reliability weight (0.251), which moves me to ¥1,989.",
+    "moved": -2
+   }
+  ],
+  "combined_target": 1985,
+  "spread_pct": 1.0,
+  "reliability": 0.251,
+  "guidance_gap_inside_band": true
+ },
+ "decision": {
+  "published_target": 1991.0,
+  "published_rating": "NEUTRAL",
+  "expected_return": 0.0739,
+  "required_return": 0.086,
+  "target_changed": false,
+  "rating_changed": false,
+  "rules_applied": [
+   "HOLD: combined target ¥1,985 is -0.30% from published (< 3.0%)",
+   "Rating stays NEUTRAL: expected return +7.4% vs required 8.6% ±3.0pp"
+  ]
+ },
+ "thresholds": {
+  "target_change_pct": 3.0,
+  "max_spread_pct": 15.0,
+  "rating_band_pp": 3.0,
+  "rating_confirm_days": 2,
+  "signal_z": 2.0,
+  "demand_rev_per_pp": 0.5,
+  "demand_rev_cap_pct": 3.0
+ },
+ "previous": {
+  "target": 1991.0,
+  "rating": "NEUTRAL"
+ }
+}
